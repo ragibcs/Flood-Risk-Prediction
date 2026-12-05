@@ -1,0 +1,36 @@
+# CSE431 — Flood Risk Prediction and Early-Warning System
+# Core scientific stack
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+scikit-learn>=1.5
+imbalanced-learn>=0.12
+
+# Plotting
+matplotlib>=3.8
+seaborn>=0.13
+plotly>=5.22
+
+# Boosting libraries
+xgboost>=2.1
+lightgbm>=4.5
+catboost>=1.2
+
+# Explainability
+shap>=0.46
+lime>=0.2.0.1     # local surrogate explanations
+
+# Application
+streamlit>=1.40
+
+# Notebook / report toolchain
+jupyter>=1.0
+nbformat>=5.10
+nbconvert>=7.16
+markdown>=3.6
+tabulate>=0.9
+
+# Utilities
+joblib>=1.4
+tqdm>=4.66
+pytest>=8.0

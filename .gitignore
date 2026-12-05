@@ -1,0 +1,31 @@
+# --- Python -----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+
+# --- Data -------------------------------------------------------------------
+data/raw/*.csv
+data/processed/*.parquet
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# --- Intermediate / large run artefacts (keep trained models in git) --------
+artifacts/reports/*.npz
+artifacts/reports/*.npy
+artifacts/reports/*.log
+
+# --- Reports (keep PDF and DOCX in git) ------------------------------------
+reports/*
+!reports/*.pdf
+!reports/*.docx
+
+# --- OS ---------------------------------------------------------------------
+.DS_Store
+Thumbs.db

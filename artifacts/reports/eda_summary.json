@@ -1,0 +1,297 @@
+{
+  "shape": [
+    1117957,
+    23
+  ],
+  "n_features_raw": 20,
+  "dtypes": {
+    "id": "int64",
+    "MonsoonIntensity": "int64",
+    "TopographyDrainage": "int64",
+    "RiverManagement": "int64",
+    "Deforestation": "int64",
+    "Urbanization": "int64",
+    "ClimateChange": "int64",
+    "DamsQuality": "int64",
+    "Siltation": "int64",
+    "AgriculturalPractices": "int64",
+    "Encroachments": "int64",
+    "IneffectiveDisasterPreparedness": "int64",
+    "DrainageSystems": "int64",
+    "CoastalVulnerability": "int64",
+    "Landslides": "int64",
+    "Watersheds": "int64",
+    "DeterioratingInfrastructure": "int64",
+    "PopulationScore": "int64",
+    "WetlandLoss": "int64",
+    "InadequatePlanning": "int64",
+    "PoliticalFactors": "int64",
+    "FloodProbability": "float64",
+    "HighFloodRisk": "int8"
+  },
+  "memory_mb": 197.88,
+  "head": [
+    {
+      "id": 0,
+      "MonsoonIntensity": 5,
+      "TopographyDrainage": 8,
+      "RiverManagement": 5,
+      "Deforestation": 8,
+      "Urbanization": 6,
+      "ClimateChange": 4,
+      "DamsQuality": 4,
+      "Siltation": 3,
+      "AgriculturalPractices": 3,
+      "Encroachments": 4,
+      "IneffectiveDisasterPreparedness": 2,
+      "DrainageSystems": 5,
+      "CoastalVulnerability": 3,
+      "Landslides": 3,
+      "Watersheds": 5,
+      "DeterioratingInfrastructure": 4,
+      "PopulationScore": 7,
+      "WetlandLoss": 5,
+      "InadequatePlanning": 7,
+      "PoliticalFactors": 3,
+      "FloodProbability": 0.445,
+      "HighFloodRisk": 0
+    },
+    {
+      "id": 1,
+      "MonsoonIntensity": 6,
+      "TopographyDrainage": 7,
+      "RiverManagement": 4,
+      "Deforestation": 4,
+      "Urbanization": 8,
+      "ClimateChange": 8,
+      "DamsQuality": 3,
+      "Siltation": 5,
+      "AgriculturalPractices": 4,
+      "Encroachments": 6,
+      "IneffectiveDisasterPreparedness": 9,
+      "DrainageSystems": 7,
+      "CoastalVulnerability": 2,
+      "Landslides": 0,
+      "Watersheds": 3,
+      "DeterioratingInfrastructure": 5,
+      "PopulationScore": 3,
+      "WetlandLoss": 3,
+      "InadequatePlanning": 4,
+      "PoliticalFactors": 3,
+      "FloodProbability": 0.45,
+      "HighFloodRisk": 0
+    },
+    {
+      "id": 2,
+      "MonsoonIntensity": 6,
+      "TopographyDrainage": 5,
+      "RiverManagement": 6,
+      "Deforestation": 7,
+      "Urbanization": 3,
+      "ClimateChange": 7,
+      "DamsQuality": 1,
+      "Siltation": 5,
+      "AgriculturalPractices": 4,
+      "Encroachments": 5,
+      "IneffectiveDisasterPreparedness": 6,
+      "DrainageSystems": 7,
+      "CoastalVulnerability": 3,
+      "Landslides": 7,
+      "Watersheds": 5,
+      "DeterioratingInfrastructure": 6,
+      "PopulationScore": 8,
+      "WetlandLoss": 2,
+      "InadequatePlanning": 3,
+      "PoliticalFactors": 3,
+      "FloodProbability": 0.53,
+      "HighFloodRisk": 0
+    }
+  ],
+  "missing_total": 0,
+  "missing_per_column": {
+    "id": 0,
+    "MonsoonIntensity": 0,
+    "TopographyDrainage": 0,
+    "RiverManagement": 0,
+    "Deforestation": 0,
+    "Urbanization": 0,
+    "ClimateChange": 0,
+    "DamsQuality": 0,
+    "Siltation": 0,
+    "AgriculturalPractices": 0,
+    "Encroachments": 0,
+    "IneffectiveDisasterPreparedness": 0,
+    "DrainageSystems": 0,
+    "CoastalVulnerability": 0,
+    "Landslides": 0,
+    "Watersheds": 0,
+    "DeterioratingInfrastructure": 0,
+    "PopulationScore": 0,
+    "WetlandLoss": 0,
+    "InadequatePlanning": 0,
+    "PoliticalFactors": 0,
+    "FloodProbability": 0,
+    "HighFloodRisk": 0
+  },
+  "duplicate_rows": 0,
+  "duplicate_feature_vectors": 0,
+  "duplicate_ids": 0,
+  "target_describe": {
+    "count": 1117957.0,
+    "mean": 0.5044803243774135,
+    "std": 0.05102609532324065,
+    "min": 0.285,
+    "25%": 0.47,
+    "50%": 0.505,
+    "75%": 0.54,
+    "max": 0.725
+  },
+  "target_skew": 0.047225586286401715,
+  "target_kurtosis": -0.0396087796663249,
+  "class_counts": {
+    "0": 895772,
+    "1": 222185
+  },
+  "positive_rate": 0.19874199097103018,
+  "imbalance_ratio": 4.031649301257961,
+  "risk_threshold": 0.55,
+  "threshold_sweep": [
+    {
+      "threshold": 0.5,
+      "positive_rate": 0.5455299264640768,
+      "imbalance_ratio": 0.8330800043943145
+    },
+    {
+      "threshold": 0.52,
+      "positive_rate": 0.3998713725125385,
+      "imbalance_ratio": 1.5008041803958938
+    },
+    {
+      "threshold": 0.54,
+      "positive_rate": 0.2609277458793138,
+      "imbalance_ratio": 2.8324785914585235
+    },
+    {
+      "threshold": 0.55,
+      "positive_rate": 0.19874199097103018,
+      "imbalance_ratio": 4.031649301257961
+    },
+    {
+      "threshold": 0.56,
+      "positive_rate": 0.14995388910306925,
+      "imbalance_ratio": 5.668716670046885
+    },
+    {
+      "threshold": 0.58,
+      "positive_rate": 0.07710940581793396,
+      "imbalance_ratio": 11.968586508903195
+    },
+    {
+      "threshold": 0.6,
+      "positive_rate": 0.03495214932238002,
+      "imbalance_ratio": 27.61054382597569
+    }
+  ],
+  "outlier_counts_iqr": {
+    "MonsoonIntensity": 9244,
+    "TopographyDrainage": 9575,
+    "RiverManagement": 29617,
+    "Deforestation": 28235,
+    "Urbanization": 9184,
+    "ClimateChange": 8702,
+    "DamsQuality": 31097,
+    "Siltation": 9079,
+    "AgriculturalPractices": 9006,
+    "Encroachments": 31141,
+    "IneffectiveDisasterPreparedness": 8945,
+    "DrainageSystems": 30060,
+    "CoastalVulnerability": 10209,
+    "Landslides": 8865,
+    "Watersheds": 9245,
+    "DeterioratingInfrastructure": 8971,
+    "PopulationScore": 9290,
+    "WetlandLoss": 29499,
+    "InadequatePlanning": 9299,
+    "PoliticalFactors": 9707
+  },
+  "outlier_total": 308970,
+  "correlation_with_target": {
+    "DeterioratingInfrastructure": 0.19,
+    "MonsoonIntensity": 0.1891,
+    "DamsQuality": 0.188,
+    "TopographyDrainage": 0.1876,
+    "RiverManagement": 0.1871,
+    "Siltation": 0.1868,
+    "PopulationScore": 0.1859,
+    "Landslides": 0.1853,
+    "ClimateChange": 0.1848,
+    "Deforestation": 0.184,
+    "WetlandLoss": 0.1834,
+    "AgriculturalPractices": 0.1834,
+    "IneffectiveDisasterPreparedness": 0.1831,
+    "PoliticalFactors": 0.1824,
+    "Watersheds": 0.1819,
+    "InadequatePlanning": 0.181,
+    "Urbanization": 0.1809,
+    "DrainageSystems": 0.1793,
+    "Encroachments": 0.1788,
+    "CoastalVulnerability": 0.1778
+  },
+  "pca_explained_variance": [
+    0.05280725585457516,
+    0.051961969684250126
+  ],
+  "drift_by_decile": {
+    "0": {
+      "mean": 0.5043191169630399,
+      "std": 0.05104356398277761
+    },
+    "1": {
+      "mean": 0.504717476475008,
+      "std": 0.050916077055912924
+    },
+    "2": {
+      "mean": 0.504334317277159,
+      "std": 0.05064009742271247
+    },
+    "3": {
+      "mean": 0.5047638108697985,
+      "std": 0.05087957405662284
+    },
+    "4": {
+      "mean": 0.5045143386167662,
+      "std": 0.051045520938494134
+    },
+    "5": {
+      "mean": 0.5045269466434098,
+      "std": 0.051139729242718944
+    },
+    "6": {
+      "mean": 0.5043096801316684,
+      "std": 0.05111541305342946
+    },
+    "7": {
+      "mean": 0.5042701373048885,
+      "std": 0.05126509468470849
+    },
+    "8": {
+      "mean": 0.5043311478049305,
+      "std": 0.05118904710539557
+    },
+    "9": {
+      "mean": 0.5047162689183871,
+      "std": 0.05102275235722936
+    }
+  },
+  "corr_id_target": -0.00018405907903987524,
+  "engineered_correlations": {
+    "Infrastructure_Deficit": -0.2611,
+    "Governance_Deficit": -0.259,
+    "Environmental_Stress": 0.3246,
+    "Urban_Pressure": 0.3706,
+    "Expert_Risk_Score": 0.9192,
+    "Risk_Spread": 0.1031,
+    "Infrastructure_Governance_Interaction": -0.3703,
+    "Catchment_Resilience": 0.6389
+  }
+}
